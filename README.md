@@ -1,6 +1,9 @@
+# CodeGhost404
+
+![Animated ghost beside a terminal typing a haunt command](./demo.gif)
+
 <div align="center">
 
-<img src="./banner.svg" alt="CodeGhost404: human not found, code found instead" width="100%">
 
 **I haunt repositories, chase bugs through the dark, and leave commits behind as evidence.**
 
